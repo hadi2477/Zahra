@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Untuk Zahra ❤️</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Animasi bunga dan bintang -->
+    <div id="particles"></div>
+
+    <!-- Halaman pembuka -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <span class="small-title">A little message for you</span>
+            <h1>Untuk <span>Zahra</span> ❤️</h1>
+            <p>Ada seseorang yang istimewa, dan namanya adalah kamu.</p>
+            <button onclick="bukaPesan()">Buka Pesan ❤️</button>
+        </div>
+    </section>
+
+    <main id="content">
+
+        <!-- Quotes -->
+        <section class="section">
+            <h2>💌 Sebuah Kata Untukmu</h2>
+            <div class="quote-card">
+                <p id="quote">
+                    Kamu adalah salah satu alasan mengapa dunia terasa lebih indah.
+                </p>
+                <button onclick="kataBerikutnya()">Kata Berikutnya ✨</button>
+            </div>
+        </section>
+
+        <!-- Alasan menyayangi Zahra -->
+        <section class="section">
+            <h2>🌷 Alasan Kamu Istimewa</h2>
+            <div class="reasons">
+                <div class="reason-card">
+                    <span>🌸</span>
+                    <h3>Senyummu</h3>
+                    <p>Senyummu punya cara sederhana untuk membuat hari terasa lebih baik.</p>
+                </div>
+
+                <div class="reason-card">
+                    <span>💗</span>
+                    <h3>Dirimu</h3>
+                    <p>Kamu tidak perlu menjadi orang lain untuk menjadi istimewa.</p>
+                </div>
+
+                <div class="reason-card">
+                    <span>🌙</span>
+                    <h3>Kehadiranmu</h3>
+                    <p>Hal sederhana terasa lebih berarti ketika ada kamu di dalamnya.</p>
+                </div>
+
+                <div class="reason-card">
+                    <span>🦋</span>
+                    <h3>Keunikanmu</h3>
+                    <p>Ada banyak hal tentangmu yang tidak bisa digantikan oleh siapa pun.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Galeri -->
+        <section class="section">
+            <h2>📸 Galeri Kenangan</h2>
+            <p class="subtitle">Setiap kenangan punya cerita tersendiri.</p>
+
+            <div class="gallery">
+                <img src="images/foto1.jpg" alt="Kenangan pertama"
+                     onerror="this.style.display='none'">
+                <img src="images/foto2.jpg" alt="Kenangan kedua"
+                     onerror="this.style.display='none'">
+                <img src="images/foto3.jpg" alt="Kenangan ketiga"
+                     onerror="this.style.display='none'">
+            </div>
+            <p class="gallery-note">Tambahkan foto kenangan kalian di folder images ❤️</p>
+        </section>
+
+        <!-- Hitung hari spesial -->
+        <section class="section">
+            <h2>⏳ Menghitung Hari Istimewa</h2>
+            <div class="countdown-card">
+                <p>Sudah berapa hari sejak tanggal spesial kita?</p>
+                <h3 id="days">Atur tanggal dahulu</h3>
+                <label for="specialDate">Tanggal spesial:</label>
+                <input type="date" id="specialDate">
+                <button onclick="hitungHari()">Hitung Hari</button>
+            </div>
+        </section>
+
+        <!-- Pesan tersembunyi -->
+        <section class="section">
+            <h2>🔐 Ada Pesan Rahasia</h2>
+            <p class="subtitle">Ketik nama di bawah ini untuk menemukan sesuatu.</p>
+
+            <div class="secret-card">
+                <input type="text" id="namaInput"
+                       placeholder="Ketik nama di sini...">
+                <button onclick="cekNama()">Buka Rahasia 💕</button>
+                <p id="secretMessage"></p>
+            </div>
+        </section>
+
+        <!-- Musik -->
+        <section class="section">
+            <h2>🎵 Musik Untukmu</h2>
+            <div class="music-card">
+                <p>Putar lagu sambil membaca pesan ini.</p>
+                <audio id="music" loop>
+                    <source src="music/lagu.mp3" type="audio/mpeg">
+                </audio>
+                <button onclick="toggleMusic()" id="musicButton">
+                    ▶ Putar Musik
+                </button>
+            </div>
+        </section>
+
+        <!-- Kejutan -->
+        <section class="section surprise-section">
+            <h2>🎁 Satu Kejutan Untuk Zahra</h2>
+            <p>Ada sesuatu yang ingin kusampaikan...</p>
+            <button onclick="kejutan()">Klik Untuk Kejutan ❤️</button>
+            <div id="surpriseMessage"></div>
+            <div id="confetti"></div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Dibuat dengan sepenuh hati ❤️</p>
+        <p>Untuk Zahra, seseorang yang istimewa.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
