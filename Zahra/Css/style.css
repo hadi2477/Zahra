@@ -1,0 +1,257 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #fff0f5, #eee7ff);
+    color: #60465d;
+    overflow-x: hidden;
+}
+
+/* Partikel bunga */
+#particles {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 10;
+    overflow: hidden;
+}
+
+.particle {
+    position: absolute;
+    top: -30px;
+    animation: fall linear forwards;
+    opacity: 0.8;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* Halaman pembuka */
+.hero {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 25px;
+    background:
+        radial-gradient(circle at top left, #ffd6e7, transparent 50%),
+        radial-gradient(circle at bottom right, #d9c7ff, transparent 50%);
+}
+
+.hero-content {
+    animation: fadeIn 2s ease;
+}
+
+.small-title {
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    font-size: 12px;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 10vw, 75px);
+    margin: 20px 0;
+    color: #9b5d83;
+}
+
+.hero h1 span {
+    color: #e36b9b;
+}
+
+.hero p {
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+
+button {
+    background: linear-gradient(135deg, #ee8fb4, #a98be8);
+    color: white;
+    border: none;
+    padding: 13px 24px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px #c58bb966;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Konten */
+#content {
+    display: none;
+    animation: fadeIn 1s ease;
+}
+
+.section {
+    padding: 70px 20px;
+    text-align: center;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.section h2 {
+    font-size: 27px;
+    color: #a45e86;
+    margin-bottom: 25px;
+}
+
+.subtitle {
+    margin-bottom: 25px;
+}
+
+/* Quotes */
+.quote-card,
+.countdown-card,
+.secret-card,
+.music-card {
+    background: #ffffffb8;
+    padding: 35px 20px;
+    border-radius: 25px;
+    box-shadow: 0 8px 30px #a67aa522;
+}
+
+.quote-card p {
+    font-size: 21px;
+    font-style: italic;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+/* Alasan */
+.reasons {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.reason-card {
+    background: #ffffffb8;
+    padding: 25px 18px;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+.reason-card:hover {
+    transform: translateY(-7px);
+}
+
+.reason-card span {
+    font-size: 35px;
+}
+
+.reason-card h3 {
+    margin: 15px 0;
+    color: #c46c9b;
+}
+
+/* Galeri */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 18px;
+    box-shadow: 0 5px 15px #a67aa533;
+}
+
+.gallery-note {
+    margin-top: 15px;
+    font-size: 13px;
+}
+
+/* Countdown */
+.countdown-card h3 {
+    font-size: 28px;
+    color: #d76b9d;
+    margin: 20px;
+}
+
+input {
+    display: block;
+    width: 100%;
+    max-width: 300px;
+    padding: 13px;
+    margin: 15px auto;
+    border: 1px solid #e5bad0;
+    border-radius: 12px;
+    outline: none;
+    background: white;
+    color: #60465d;
+}
+
+/* Pesan rahasia */
+#secretMessage {
+    margin-top: 20px;
+    font-size: 18px;
+    line-height: 1.6;
+    color: #d05f95;
+}
+
+/* Kejutan */
+.surprise-section {
+    padding-bottom: 100px;
+}
+
+#surpriseMessage {
+    margin-top: 25px;
+    font-size: 22px;
+    font-weight: bold;
+    color: #d45f98;
+    line-height: 1.6;
+}
+
+footer {
+    text-align: center;
+    padding: 30px 15px;
+    background: #eac8df;
+    line-height: 2;
+    font-size: 14px;
+}
+
+@media (max-width: 600px) {
+    .section {
+        padding: 50px 18px;
+    }
+
+    .section h2 {
+        font-size: 23px;
+    }
+
+    .quote-card p {
+        font-size: 18px;
+    }
+}
